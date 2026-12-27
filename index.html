@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="popup.js" defer></script>
+    <script src="function.js" defer></script>
+
+</head>
+<body>
+   <article class="art1">
+    <h1>AzerType</h1>
+    <h3>L'application pour écrire plus vite!</h3>
+    <p>AzerType est une application en ligne pour apprendre à taper plus vite au clavier:) </p>
+    <div class="content">
+        <form action="">
+        <div class="zoneoptions">
+            <p>Choisissez votre option et taper la proposition qui s'affiche dans le champ en-dessous.</p>
+            <div class="optionsources"> 
+            <label for="mots"><input type="radio" value="mots" name="optionselection" id="mots" checked>Mots</label>
+            <label for="phrases"><input type="radio" value="phrases" name="optionselection" id="phrases" checked>
+                Phrases</label>
+            </div>
+        </div>
+        <div class="zoneProposition">
+            <p>Azerty</p>
+        </div>
+        <div class="zonesaisie">
+            <input type="text" name="textete" id="inputEcriture">
+            <button type="button">Valider</button>
+        </div>
+        <div class="zonescore">
+            <p>Votre score: <span>0</span></p>
+        </div>
+        <div class="zonePartage">
+            <button >Partager</button>
+        </div>
+        </form>
+    </div >
+   </article>
+   <footer>
+    <p>@Copyright:Openclassrooms refais par Hamid Tiamiyou</p>
+   </footer> 
+   <!-- gestion du popup -->
+    <div class="popupBackground">
+        <div class="popup">
+            <div>Partager votre score</div>
+            <form action="" class="formPartage" novalidate>
+                <label for="nom">Votre nom</label>
+                <input type="text" name="nom" id="nom" placeholder="votre nom">
+                <label for="nom">Avec qui voulez-vous partager votre score?</label>
+                <input type="email" name="email" id="email" placeholder="nom@domaine.com">
+                <button id="btnEnvoyerMail">Envoyer</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
